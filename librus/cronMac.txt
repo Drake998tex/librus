@@ -1,0 +1,1 @@
+30 7 * * * /Applications/XAMPP/xamppfiles/bin/php /Applications/XAMPP/xamppfiles/htdocs/cron/mailer.php

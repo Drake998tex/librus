@@ -1,0 +1,4 @@
+AuthType Basic
+AuthName "Librus - strefa chroniona"
+AuthUserFile "/Applications/XAMPP/xamppfiles/apache2/passwd/.htpasswd"
+Require valid-user

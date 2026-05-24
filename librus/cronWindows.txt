@@ -1,0 +1,8 @@
+Program:
+C:\xampp\php\php.exe
+
+Argumenty:
+C:\xampp\htdocs\cron\mailer.php
+
+Cyklicznosc:
+codziennie 07:30
